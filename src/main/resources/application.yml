@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: webflux
+
+  mongodb:
+    uri: mongodb://localhost:27017/employeedb
+
+server:
+  port: 9292
